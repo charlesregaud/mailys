@@ -231,6 +231,15 @@
 
   .btn:hover .btn-arrow { opacity: 1; transform: translateX(4px); }
 
+  .btn-soon {
+    cursor: default;
+    pointer-events: none;
+    border-color: rgba(212,196,168,0.4);
+    background: rgba(255,255,255,0.15);
+  }
+
+  .btn-soon .btn-left { opacity: 0.45; }
+
   .btn-sub {
     border-color: rgba(212,196,168,0.4);
     background: rgba(255,255,255,0.2);
@@ -301,14 +310,13 @@
         <span class="btn-arrow">&#8594;</span>
       </a>
 
-      <!-- REPLACE: Cults3D URL once the listing is live -->
-      <a href="CULTS3D_URL" target="_blank" class="btn">
+      <!-- Cults3D: coming soon. When live, replace this div with an <a href="CULTS3D_URL" target="_blank" class="btn"> and restore the arrow -->
+      <div class="btn btn-soon" aria-disabled="true">
         <div class="btn-left">
           <span class="btn-platform">Cults3D</span>
-          <span class="btn-desc">MAILYS table lamp &middot; STL files</span>
+          <span class="btn-desc">MAILYS table lamp &middot; coming soon</span>
         </div>
-        <span class="btn-arrow">&#8594;</span>
-      </a>
+      </div>
 
       <a href="https://www.cubee3d.com/plans/?code=JFgSZWCUjWju" target="_blank" class="btn btn-sub">
         <div class="btn-left">
